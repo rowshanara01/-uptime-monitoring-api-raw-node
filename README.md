@@ -39,7 +39,7 @@ Please follow the below instructions to run this project in your machine:
    ```
 6. Your app should be available in http://localhost:3000
 
-### Old users who previously cloned the repository ###
+#### Old users who previously cloned the repository ####
 
 Just pull the updated code and follow corresponding lesson README file
 
