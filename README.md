@@ -41,7 +41,7 @@ Please follow the below instructions to run this project in your machine:
 
 #### Old users who previously cloned the repository ####
 
-Just pull the updated code and follow corresponding lesson README file
+Just pull the updated code and follow corresponding lesson README files
 
 ```sh
 git pull
